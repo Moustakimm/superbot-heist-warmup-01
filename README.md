@@ -1,4 +1,6 @@
-[![points](https://img.shields.io/badge/points-6%20%2F%206-blue)](https://make.fun/c/superbot-heist-warmup-01) [![wire bytes](https://img.shields.io/badge/wire%20bytes-872-informational)](https://make.fun/c/superbot-heist-warmup-01) [![requests](https://img.shields.io/badge/requests-7-informational)](https://make.fun/c/superbot-heist-warmup-01)
+[![make.fun · superbot-heist-warmup-01](https://make.fun/badge/superbot-heist-warmup-01.svg)](https://make.fun/bounty/superbot-heist-warmup-01?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+[![rank](https://make.fun/badge/superbot-heist-warmup-01/Moustakimm/superbot-heist-warmup-01/rank.svg)](https://make.fun/bounty/superbot-heist-warmup-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+[![reward](https://make.fun/badge/superbot-heist-warmup-01/Moustakimm/superbot-heist-warmup-01/reward.svg)](https://make.fun/bounty/superbot-heist-warmup-01?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
 
 # superbot-heist-warmup-01
 
